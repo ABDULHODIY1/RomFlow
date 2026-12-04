@@ -1,9 +1,9 @@
 {
   "format": "romflow-manufacturers",
-  "version": 20,
-  "date": "2026-12-02",
+  "version": 21,
+  "date": "2026-12-04",
   "country": "UZ",
-  "referenceUsdRate": 12046,
+  "referenceUsdRate": 12057,
   "note": "Narxlar ochiq manbalardan (zavod saytlari, Prom.uz, Stroyka.uz, Flagma.uz va dilerlar sahifalari) olingan bozor narxlariga moslab hisoblangan taxminiy tannarx. Profil narxi 1 metr uchun, dollarda; so‘mga Markaziy bank kursida o‘tkaziladi. Diler narxingizni kiritsangiz yoki jadvaldan yuklasangiz, sizniki ishlatiladi.",
   "common": {
     "glass": 4.55,
@@ -1079,28 +1079,28 @@
       "name": "Oddiy shisha 6 mm",
       "kind": "clear",
       "thicknessMm": 6,
-      "usd": 6.83
+      "usd": 6.82
     },
     {
       "id": "toned4",
       "name": "Tonirovka shisha 4 mm",
       "kind": "toned",
       "thicknessMm": 4,
-      "usd": 6.83
+      "usd": 6.82
     },
     {
       "id": "matte4",
       "name": "Xira (matoviy) shisha 4 mm",
       "kind": "matte",
       "thicknessMm": 4,
-      "usd": 7.29
+      "usd": 7.28
     },
     {
       "id": "lowe4",
       "name": "Energiya tejovchi (Low-E) shisha 4 mm",
       "kind": "lowe",
       "thicknessMm": 4,
-      "usd": 7.74
+      "usd": 7.73
     },
     {
       "id": "tempered10",
