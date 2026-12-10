@@ -1,9 +1,9 @@
 {
   "format": "romflow-manufacturers",
-  "version": 23,
-  "date": "2026-12-08",
+  "version": 24,
+  "date": "2026-12-10",
   "country": "UZ",
-  "referenceUsdRate": 12102,
+  "referenceUsdRate": 12121,
   "note": "Narxlar ochiq manbalardan (zavod saytlari, Prom.uz, Stroyka.uz, Flagma.uz va dilerlar sahifalari) olingan bozor narxlariga moslab hisoblangan taxminiy tannarx. Profil narxi 1 metr uchun, dollarda; so‘mga Markaziy bank kursida o‘tkaziladi. Diler narxingizni kiritsangiz yoki jadvaldan yuklasangiz, sizniki ishlatiladi.",
   "common": {
     "glass": 4.53,
@@ -217,8 +217,8 @@
       },
       "usd": {
         "frame": 2.63,
-        "sash": 3.04,
-        "mullion": 3.04,
+        "sash": 3.03,
+        "mullion": 3.03,
         "bead": 0.97,
         "tiltKit": 6
       },
@@ -1054,7 +1054,7 @@
       "name": "Oddiy shisha 3,5 mm",
       "kind": "clear",
       "thicknessMm": 3.5,
-      "usd": 3.97,
+      "usd": 3.96,
       "source": "Stroyka.uz — Maple Group",
       "url": "https://stroyka.uz/offers/steklo",
       "seen": "2026-11",
@@ -1072,35 +1072,35 @@
       "name": "Oddiy shisha 5 mm",
       "kind": "clear",
       "thicknessMm": 5,
-      "usd": 5.67
+      "usd": 5.66
     },
     {
       "id": "clear6",
       "name": "Oddiy shisha 6 mm",
       "kind": "clear",
       "thicknessMm": 6,
-      "usd": 6.8
+      "usd": 6.79
     },
     {
       "id": "toned4",
       "name": "Tonirovka shisha 4 mm",
       "kind": "toned",
       "thicknessMm": 4,
-      "usd": 6.8
+      "usd": 6.79
     },
     {
       "id": "matte4",
       "name": "Xira (matoviy) shisha 4 mm",
       "kind": "matte",
       "thicknessMm": 4,
-      "usd": 7.25
+      "usd": 7.24
     },
     {
       "id": "lowe4",
       "name": "Energiya tejovchi (Low-E) shisha 4 mm",
       "kind": "lowe",
       "thicknessMm": 4,
-      "usd": 7.71
+      "usd": 7.69
     },
     {
       "id": "tempered10",
