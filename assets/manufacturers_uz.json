@@ -1,12 +1,12 @@
 {
   "format": "romflow-manufacturers",
-  "version": 28,
-  "date": "2026-12-14",
+  "version": 29,
+  "date": "2026-12-15",
   "country": "UZ",
-  "referenceUsdRate": 12186,
+  "referenceUsdRate": 12213,
   "note": "Narxlar ochiq manbalardan (zavod saytlari, Prom.uz, Stroyka.uz, Flagma.uz va dilerlar sahifalari) olingan bozor narxlariga moslab hisoblangan taxminiy tannarx. Profil narxi 1 metr uchun, dollarda; so‘mga Markaziy bank kursida o‘tkaziladi. Diler narxingizni kiritsangiz yoki jadvaldan yuklasangiz, sizniki ishlatiladi.",
   "common": {
-    "glass": 4.5,
+    "glass": 4.49,
     "spacer": 0.35,
     "spacerCorner": 0.06,
     "butyl": 0.05,
@@ -217,8 +217,8 @@
       },
       "usd": {
         "frame": 2.61,
-        "sash": 3.02,
-        "mullion": 3.02,
+        "sash": 3.01,
+        "mullion": 3.01,
         "bead": 0.96,
         "tiltKit": 6
       },
@@ -1054,7 +1054,7 @@
       "name": "Oddiy shisha 3,5 mm",
       "kind": "clear",
       "thicknessMm": 3.5,
-      "usd": 3.94,
+      "usd": 3.93,
       "source": "Stroyka.uz — Maple Group",
       "url": "https://stroyka.uz/offers/steklo",
       "seen": "2026-11",
@@ -1065,42 +1065,42 @@
       "name": "Oddiy shisha 4 mm",
       "kind": "clear",
       "thicknessMm": 4,
-      "usd": 4.5
+      "usd": 4.49
     },
     {
       "id": "clear5",
       "name": "Oddiy shisha 5 mm",
       "kind": "clear",
       "thicknessMm": 5,
-      "usd": 5.63
+      "usd": 5.61
     },
     {
       "id": "clear6",
       "name": "Oddiy shisha 6 mm",
       "kind": "clear",
       "thicknessMm": 6,
-      "usd": 6.75
+      "usd": 6.74
     },
     {
       "id": "toned4",
       "name": "Tonirovka shisha 4 mm",
       "kind": "toned",
       "thicknessMm": 4,
-      "usd": 6.75
+      "usd": 6.74
     },
     {
       "id": "matte4",
       "name": "Xira (matoviy) shisha 4 mm",
       "kind": "matte",
       "thicknessMm": 4,
-      "usd": 7.2
+      "usd": 7.19
     },
     {
       "id": "lowe4",
       "name": "Energiya tejovchi (Low-E) shisha 4 mm",
       "kind": "lowe",
       "thicknessMm": 4,
-      "usd": 7.65
+      "usd": 7.64
     },
     {
       "id": "tempered10",
