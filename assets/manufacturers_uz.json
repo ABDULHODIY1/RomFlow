@@ -1,9 +1,9 @@
 {
   "format": "romflow-manufacturers",
-  "version": 40,
-  "date": "2026-12-30",
+  "version": 41,
+  "date": "2026-12-31",
   "country": "UZ",
-  "referenceUsdRate": 12302,
+  "referenceUsdRate": 12304,
   "note": "Narxlar ochiq manbalardan (zavod saytlari, Prom.uz, Stroyka.uz, Flagma.uz va dilerlar sahifalari) olingan bozor narxlariga moslab hisoblangan taxminiy tannarx. Profil narxi 1 metr uchun, dollarda; so‘mga Markaziy bank kursida o‘tkaziladi. Diler narxingizni kiritsangiz yoki jadvaldan yuklasangiz, sizniki ishlatiladi.",
   "common": {
     "glass": 4.46,
